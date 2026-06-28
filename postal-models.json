@@ -1,0 +1,11 @@
+{
+  "version": "agid-postal-models-v1",
+  "models": [
+    "postal-code-available-reliable-api",
+    "postal-code-available-weak-api",
+    "no-postal-code-strong-geo-oss",
+    "no-postal-code-weak-geo-oss"
+  ],
+  "generatedCodesAreNotOfficial": true,
+  "requiresHumanReviewBeforePublication": true
+}

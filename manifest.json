@@ -1,0 +1,12 @@
+{
+  "version": "agid-pack-manifest-v1",
+  "repository": "agid-postal-country-pack-template",
+  "owner": "dawnportinfo-design",
+  "status": "seeded",
+  "createdFor": "AGID staged public repository rollout",
+  "storesPersonalAddressMaterial": false,
+  "heavyDataPolicy": "external-content-addressed-packs",
+  "defaultBranch": "main",
+  "kind": "postal-country-pack-template",
+  "scope": "Postal Forge templates for official, weak, and no-postal-code regions."
+}
